@@ -1,0 +1,58 @@
+body{
+    background-color: bisque;
+}
+.toolbar{
+    display: flex;
+    flex-direction: row;
+    max-width: 100%;
+    justify-content: center;
+    padding: 10px;
+}
+.toolitem{
+    border: 3px solid red;
+    color: red;
+    font-size: 40px;
+    text-align: center;
+    height: 100px;
+    width: 800px;
+    align-items: center;
+}
+.Rachael{
+    display: flex;
+    justify-content: center;
+    max-width: 100%;
+    max-height: auto;
+    overflow: hidden;
+}
+#Rachaelimg{
+    width: 100%;
+    height: 1000px;
+}
+.welcome{
+    display:flex;
+    max-width: 100%;
+    justify-content: center;
+    padding: 10px;
+}
+#welcomeimg{
+    width: 3000px;
+    height: auto;
+}
+.paragraph{
+    display: flex;
+    justify-content: center;
+}
+p {
+    font-size: 62px;
+    text-align: center;
+}
+.socials{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.socialimg{
+    padding: 200px;
+    height: 6.25%;
+    width: 6.25%;    
+}
